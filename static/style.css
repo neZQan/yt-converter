@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; background: #111; color: #eee; margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; }
+form { display: flex; gap: .5rem; flex-wrap: wrap; }
+input, select, button { padding: .7rem; border-radius: 6px; border: 1px solid #444; background: #222; color: #eee; font-size: 1rem; }
+input { flex: 1 1 300px; }
+button { background: #e62117; border-color: #e62117; cursor: pointer; }
+button:disabled { opacity: .5; cursor: wait; }
+#message { min-height: 1.5rem; }
+#message.error { color: #ff6b6b; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid #333; align-items: center; }
+li span { overflow-wrap: anywhere; }
+a { color: #6cb6ff; white-space: nowrap; }
